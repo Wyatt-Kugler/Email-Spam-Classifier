@@ -1,0 +1,22 @@
+
+# Python virtual environment
+venv/
+.env/
+
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Optional: ignore .idea if using PyCharm
+.idea/
